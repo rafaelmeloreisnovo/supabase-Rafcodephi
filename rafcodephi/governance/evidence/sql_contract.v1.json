@@ -1,0 +1,192 @@
+{
+  "schema": "rafcodephi.sql_evidence.v1",
+  "baseline_commit": "fd9fcb1b71cdfb403e2fdec4eca13dbb47c7685e",
+  "scope": "rafcodephi/governance",
+  "root_license_blob_sha1": "49ea124025275674563eeff03af0f653ca49fdc0",
+  "claim_allowed": false,
+  "rights": {
+    "existing_overlay": "Apache-2.0; retain existing notices",
+    "new_restricted_bitcontract": "NOT_INCLUDED; rights and final license review pending",
+    "copyright_holder": "TOKEN_VAZIO_PER_CONTRIBUTION",
+    "provenance": "Git history records contribution; not independent title proof"
+  },
+  "baseline_sql": [
+    {
+      "path": "rafcodephi/governance/sql/drive_cloud_selection_intents_v1.DRAFT.sql",
+      "git_blob_sha1": "d57f1c43ef76fe8940feeaf2d471f7dcb9a6f221",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/drive_github_correspondence_v1.DRAFT.sql",
+      "git_blob_sha1": "3d5ef005fa3f9557765641aa6d5a65fc774ba127",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/drive_metadata_index_v1.DRAFT.sql",
+      "git_blob_sha1": "d7547240c74f053649a6796f74f55ea96b2abaf9",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/drive_query_path_v1.DRAFT.sql",
+      "git_blob_sha1": "aa82e96abf2bd9beb1ecab0e61eefdda7c3a8493",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/github_tree_catalog_v1.DRAFT.sql",
+      "git_blob_sha1": "3a3330f15ad8f6040052ebebea131835ae170276",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/github_tree_catalog_v1.test.sql",
+      "git_blob_sha1": "d5e3d63465cfe45747b018088f9758ce288959fb",
+      "source_class": "TEST_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/log999_three_layer_projection.v1.DRAFT.sql",
+      "git_blob_sha1": "6a9d728a0ae1892054aa24f3da9dd4116346e863",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/mapa_driver_l9_v1.DRAFT.sql",
+      "git_blob_sha1": "e37f06bce173b7b2a2394eb9bbcfa6cd00560810",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/omega_forest_route_matrix_v1.DRAFT.sql",
+      "git_blob_sha1": "bc0ffa32020de7b92aaa47132be38a729ab82f37",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/omega_forest_route_matrix_v1.VERIFY.sql",
+      "git_blob_sha1": "d22867f778d6529fafbb26cc5697a01716fecaeb",
+      "source_class": "TEST_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafaelia_federated_data_schema.v1.DRAFT.sql",
+      "git_blob_sha1": "b4e06c77c15128d5992c3243fc7b40e95b7a9940",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafaelia_nested_provenance_custody.v1.DRAFT.sql",
+      "git_blob_sha1": "71a082e006f6b410160db39fa5933e02e9a917a1",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafdb_federated_events_v1.DRAFT.sql",
+      "git_blob_sha1": "7a7696985dc50cd18b12d6d6e7a45d377c65f26c",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafdb_federated_events_v1.test.sql",
+      "git_blob_sha1": "90340908c6315231e2e58a54edc50aacf8ce6b95",
+      "source_class": "TEST_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/reconstruction_links_v1.sql",
+      "git_blob_sha1": "8361249b084296b69b47e137b45726fd49202f18",
+      "source_class": "SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/reconstruction_links_v1.test.sql",
+      "git_blob_sha1": "800b5179a47ac8d133da940717dc13ef0cd14782",
+      "source_class": "TEST_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/schema_request_control_v1.DRAFT.sql",
+      "git_blob_sha1": "d34ed733fe8681e50518db09612402dd682e11d9",
+      "source_class": "DRAFT_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    },
+    {
+      "path": "rafcodephi/governance/sql/schema_request_control_v1.test.sql",
+      "git_blob_sha1": "54156a208fec1b640be05d274a6e71252cf17726",
+      "source_class": "TEST_SOURCE",
+      "execution": "NOT_RUN_IN_THIS_CHANGE",
+      "license_boundary": "legacy_overlay; preserve per-file notices",
+      "claim_allowed": false
+    }
+  ],
+  "requirements": [
+    {
+      "id": "RSC-001",
+      "intent": "reject TRUNCATE through existing rejector",
+      "source": "rafcodephi/governance/sql/rafdb_truncate_guard_v1.REVIEW.sql",
+      "test": "rafcodephi/governance/sql/rafdb_truncate_guard_v1.test.sql",
+      "status": "IMPLEMENTED_UNTESTED",
+      "acceptance": "isolated PostgreSQL fixture rejects UPDATE DELETE TRUNCATE with SQLSTATE 23514; row preserved"
+    },
+    {
+      "id": "RSC-002",
+      "intent": "review scope and rollback",
+      "source": "rafcodephi/governance/sql/rafdb_truncate_guard_v1.REVIEW.sql",
+      "test": "rafcodephi/governance/sql/rafdb_truncate_guard_v1.test.sql",
+      "status": "IMPLEMENTED_UNTESTED",
+      "acceptance": "disposable database only; rollback; no provider write"
+    },
+    {
+      "id": "RSC-003",
+      "intent": "preserve inherited license and previous source",
+      "source": "rafcodephi/governance/sql/rafdb_truncate_guard_v1.REVIEW.sql",
+      "test": "rafcodephi/governance/evidence/verify_sql_contract.py",
+      "status": "SOURCE_ONLY",
+      "acceptance": "all 18 predecessor blobs and root license match baseline"
+    }
+  ],
+  "release_gates": {
+    "provider_deployment": "NOT_RUN",
+    "ci": "NOT_RUN",
+    "certification": "NOT_CLAIMED",
+    "independent_review": "TOKEN_VAZIO",
+    "rollback": "abandon candidate branch or revert additive commit; no live rollback required"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "rafcodephi.change_receipt.v1",
+  "predecessor": "fd9fcb1b71cdfb403e2fdec4eca13dbb47c7685e",
+  "source": "GitHub baseline directory readback",
+  "scope": "public-safe legacy SQL overlay review",
+  "delta": [
+    "rafcodephi/governance/sql/rafdb_truncate_guard_v1.REVIEW.sql",
+    "rafcodephi/governance/sql/rafdb_truncate_guard_v1.test.sql",
+    "rafcodephi/governance/evidence/sql_contract.v1.json",
+    "rafcodephi/governance/evidence/verify_sql_contract.py",
+    "rafcodephi/governance/evidence/README.md",
+    "rafcodephi/governance/README.md"
+  ],
+  "state": "REVIEW_CANDIDATE",
+  "sql_execution": "NOT_RUN",
+  "provider_write": "NOT_RUN",
+  "ci": "NOT_RUN",
+  "license": "Apache-2.0 legacy scope only",
+  "claim_allowed": false,
+  "next": "verify checkout; run disposable SQL fixture; review and authorize provider migration separately",
+  "rollback": "revert additive commit; no live changes"
+}
