@@ -46,3 +46,7 @@ No formal certification, independent audit, benchmark, or full CI is asserted.
 Baseline fd9fcb1b71cdfb403e2fdec4eca13dbb47c7685e. Existing files pinned, no provider changes.
 SOURCE != ARTIFACT != EXECUTION != EVIDENCE != CLAIM.
 claim_allowed=false. Rollback: abandon branch or revert additive commit after review.
+
+## Migration inventory reconciliation
+
+`reconcile_migrations.py` accepts a local authorized migration inventory and a separately reviewed filename mapping. It is read-only, uses the Python standard library, and does not connect to a database. Name matches are candidates only; unmatched records remain `TOKEN_VAZIO_SOURCE_REF`. SQL equivalence is not tested. Never publish private input/output inventories. Run `python3 reconcile_migrations.py inventory.json rules.json` and `python3 -m unittest -v test_reconcile_migrations` from this directory.
