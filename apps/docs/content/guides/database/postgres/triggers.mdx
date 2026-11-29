@@ -102,6 +102,8 @@ There are two options available for executing triggers:
 - `for each row`: specifies that the trigger function should be executed once for each affected row.
 - `for each statement`: the trigger is executed once for the entire operation (for example, once on insert). This can be more efficient than `for each row` when dealing with multiple rows affected by a single SQL statement, as they allow you to perform calculations or updates on groups of rows at once.
 
+`TRUNCATE` triggers must use `for each statement`. `TRUNCATE` doesn't fire `DELETE` triggers and isn't subject to Row Level Security (RLS). Restrict the `TRUNCATE` privilege to roles that need it.
+
 ## Dropping a trigger
 
 You can delete a trigger using the `drop trigger` command:
