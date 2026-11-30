@@ -23,3 +23,7 @@ When performing authorized RAFAELIA work, follow `INTENT -> CURRENT_STATE -> μR
 ## Evidence and completion
 
 `SOURCE != ARTIFACT != EXECUTION != EVIDENCE != CLAIM`. Preserve the pre-change commit SHA. Prefer isolated branch + draft PR. Run static validation and CI, record exact head and check conclusions, and require review before merge. State `IMPLEMENTED_UNTESTED` when relevant; do not call it `PASS`. Record `R3 = <F_ok,F_gap,F_next>`; write append-only receipts only to authorized stores after material deltas and verification, never fabricate readback. No self-triggering autonomous workflow.
+
+## Reconstruction route
+
+Use [START HERE Ω](START_HERE.md) and resolve the requested route in the machine-readable catalog. Read dependencies and acceptance before execution; a route is not permission. Re-observe exact HEAD and preserve earlier receipts.

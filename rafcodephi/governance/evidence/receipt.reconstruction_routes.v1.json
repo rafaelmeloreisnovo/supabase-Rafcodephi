@@ -1,0 +1,19 @@
+{
+  "schema": "rafcodephi.change_receipt.v1",
+  "predecessor": "42ce8fde84027c9dd1199de2b19759aaa9f36429",
+  "scope": "public-safe route catalog and documentation",
+  "observed_inventory_files": 45,
+  "observed_sql_files": 20,
+  "route_count": 13,
+  "validation": {
+    "catalog_coverage": "PASS_SCOPED",
+    "dependency_order": "PASS_SCOPED",
+    "provider_tree_truncated": false,
+    "python_verifier": "NOT_RUN",
+    "sql": "NOT_RUN",
+    "provider_write": "NOT_RUN"
+  },
+  "claim_allowed": false,
+  "rollback": "review revert of this additive commit; preserve predecessor and receipts",
+  "next": "execute exact-checkout verifier, isolated SQL gates and PR review"
+}

@@ -1,0 +1,565 @@
+{
+  "schema": "rafcodephi.reconstruction_routes.v1",
+  "snapshot_kind": "PREDECESSOR_SOURCE_INVENTORY",
+  "predecessor_commit": "42ce8fde84027c9dd1199de2b19759aaa9f36429",
+  "predecessor_overlay_tree": "0910a2c63190cc5d308a57bac22f7323b26ba4f8",
+  "upstream_sync_candidate": "6a71f30402c187e777dfad622ad71d8a1eb6f119",
+  "pinned_upstream": "2135b29416831c0c9bec554c86dd2d806577a085",
+  "root_license_blob_sha1": "49ea124025275674563eeff03af0f653ca49fdc0",
+  "scope": "public repository source only; not provider catalog or runtime",
+  "claim_allowed": false,
+  "inventory": [
+    {
+      "path": "rafcodephi/AGENTS.md",
+      "git_blob_sha1": "d2b587d0ee39c01038773555e52a0bcb57e40d23",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/FEDERATED_RECEIPT_V1.schema.json",
+      "git_blob_sha1": "3601b6c44f7843d2e58b48ed97e263007b7ff91c",
+      "role": "STRUCTURED_SOURCE"
+    },
+    {
+      "path": "rafcodephi/FEDERATION_CONTRACT_V1.md",
+      "git_blob_sha1": "e7133a98bd00049ed2a1d2f610d36f58545cfa9f",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/data_federation_contract.v1.json",
+      "git_blob_sha1": "16fe196c7826e70840d0f7be093f89dcef6245c4",
+      "role": "STRUCTURED_SOURCE"
+    },
+    {
+      "path": "rafcodephi/governance/DATA_FEDERATION_V1.md",
+      "git_blob_sha1": "6e3a3b847c2913e1c86a18d1b49637deba0385e7",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/data_federation.v1.json",
+      "git_blob_sha1": "1b0d719bd33cbd895964b5919218ceb5723324f2",
+      "role": "STRUCTURED_SOURCE"
+    },
+    {
+      "path": "rafcodephi/governance/evidence/README.md",
+      "git_blob_sha1": "0da8ac0e8013191fd780d9b2ed5b3425afd2b34b",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/evidence/receipt.migration_crosswalk.v1.json",
+      "git_blob_sha1": "b8db1347cc323ed567a4ed0ace0d380308940269",
+      "role": "STRUCTURED_SOURCE"
+    },
+    {
+      "path": "rafcodephi/governance/evidence/receipt.v1.json",
+      "git_blob_sha1": "6e2d82d6f6a65eb0981bca6f6a010ffc8a164cf4",
+      "role": "STRUCTURED_SOURCE"
+    },
+    {
+      "path": "rafcodephi/governance/evidence/reconcile_migrations.py",
+      "git_blob_sha1": "c3a8c87f6599932dad42be6fc219bb43af143b3e",
+      "role": "HOST_TOOL"
+    },
+    {
+      "path": "rafcodephi/governance/evidence/sql_contract.v1.json",
+      "git_blob_sha1": "a3090ac533bf076783bcb028ae1583a97d74958d",
+      "role": "STRUCTURED_SOURCE"
+    },
+    {
+      "path": "rafcodephi/governance/evidence/test_reconcile_migrations.py",
+      "git_blob_sha1": "d8aad1412cf5f839672c850e29ff18b09325b799",
+      "role": "HOST_TOOL"
+    },
+    {
+      "path": "rafcodephi/governance/evidence/verify_sql_contract.py",
+      "git_blob_sha1": "d20c68111f5e2c180a23d893677b435fc3e9b410",
+      "role": "HOST_TOOL"
+    },
+    {
+      "path": "rafcodephi/governance/GITHUB_TREE_CATALOG_V1.md",
+      "git_blob_sha1": "642981e67be5bf22071091ae1b4c0d4e4341f6db",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/LOG999_THREE_LAYER_CROSSWALK_V1.md",
+      "git_blob_sha1": "2b074d3c0a9136dc512c2a1ca7739ab44f3b39e1",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/NESTED_PROVENANCE_CUSTODY_V1.md",
+      "git_blob_sha1": "a2ebda926ba1e518781b5cc0abcbae6e43833ef1",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/nested_provenance_custody.v1.json",
+      "git_blob_sha1": "87f72f6b5bf4e692473bd26f2804f4767281177f",
+      "role": "STRUCTURED_SOURCE"
+    },
+    {
+      "path": "rafcodephi/governance/RAFDB_SUPABASE_FEDERATION_V1.md",
+      "git_blob_sha1": "672440b2e3e63750e51747fddf7de3a4dd67da36",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/README.md",
+      "git_blob_sha1": "3ce035586a807b40cfff52f152489f1611dae8ae",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/RECONSTRUCTION_LINKS_V1.md",
+      "git_blob_sha1": "e8a3696926d1ccbe32504dae291370739accb594",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/SECURITY_ACCEPTANCE_V1.md",
+      "git_blob_sha1": "663f16026ca60cddff4a022f9dd3964f2b948abc",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/drive_cloud_selection_intents_v1.DRAFT.sql",
+      "git_blob_sha1": "d57f1c43ef76fe8940feeaf2d471f7dcb9a6f221",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/drive_github_correspondence_v1.DRAFT.sql",
+      "git_blob_sha1": "3d5ef005fa3f9557765641aa6d5a65fc774ba127",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/drive_metadata_index_v1.DRAFT.sql",
+      "git_blob_sha1": "d7547240c74f053649a6796f74f55ea96b2abaf9",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/drive_query_path_v1.DRAFT.sql",
+      "git_blob_sha1": "aa82e96abf2bd9beb1ecab0e61eefdda7c3a8493",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/github_tree_catalog_v1.DRAFT.sql",
+      "git_blob_sha1": "3a3330f15ad8f6040052ebebea131835ae170276",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/github_tree_catalog_v1.test.sql",
+      "git_blob_sha1": "d5e3d63465cfe45747b018088f9758ce288959fb",
+      "role": "TEST"
+    },
+    {
+      "path": "rafcodephi/governance/sql/log999_three_layer_projection.v1.DRAFT.sql",
+      "git_blob_sha1": "6a9d728a0ae1892054aa24f3da9dd4116346e863",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/mapa_driver_l9_v1.DRAFT.sql",
+      "git_blob_sha1": "e37f06bce173b7b2a2394eb9bbcfa6cd00560810",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/omega_forest_route_matrix_v1.DRAFT.sql",
+      "git_blob_sha1": "bc0ffa32020de7b92aaa47132be38a729ab82f37",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/omega_forest_route_matrix_v1.VERIFY.sql",
+      "git_blob_sha1": "d22867f778d6529fafbb26cc5697a01716fecaeb",
+      "role": "VERIFY"
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafaelia_federated_data_schema.v1.DRAFT.sql",
+      "git_blob_sha1": "b4e06c77c15128d5992c3243fc7b40e95b7a9940",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafaelia_nested_provenance_custody.v1.DRAFT.sql",
+      "git_blob_sha1": "71a082e006f6b410160db39fa5933e02e9a917a1",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafdb_federated_events_v1.DRAFT.sql",
+      "git_blob_sha1": "7a7696985dc50cd18b12d6d6e7a45d377c65f26c",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafdb_federated_events_v1.test.sql",
+      "git_blob_sha1": "90340908c6315231e2e58a54edc50aacf8ce6b95",
+      "role": "TEST"
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafdb_truncate_guard_v1.REVIEW.sql",
+      "git_blob_sha1": "f20a316a4237bc3883ca51b83444d91a8a19e01d",
+      "role": "REVIEW"
+    },
+    {
+      "path": "rafcodephi/governance/sql/rafdb_truncate_guard_v1.test.sql",
+      "git_blob_sha1": "9ac1d32164790f485ccaad71fb7d8f6d41a78bc2",
+      "role": "TEST"
+    },
+    {
+      "path": "rafcodephi/governance/sql/reconstruction_links_v1.sql",
+      "git_blob_sha1": "8361249b084296b69b47e137b45726fd49202f18",
+      "role": "SQL_SOURCE"
+    },
+    {
+      "path": "rafcodephi/governance/sql/reconstruction_links_v1.test.sql",
+      "git_blob_sha1": "800b5179a47ac8d133da940717dc13ef0cd14782",
+      "role": "TEST"
+    },
+    {
+      "path": "rafcodephi/governance/sql/schema_request_control_v1.DRAFT.sql",
+      "git_blob_sha1": "d34ed733fe8681e50518db09612402dd682e11d9",
+      "role": "DRAFT"
+    },
+    {
+      "path": "rafcodephi/governance/sql/schema_request_control_v1.test.sql",
+      "git_blob_sha1": "54156a208fec1b640be05d274a6e71252cf17726",
+      "role": "TEST"
+    },
+    {
+      "path": "rafcodephi/governance/TRIGGER_SCHEMA_BRIDGE_V1.md",
+      "git_blob_sha1": "a562e2c0e342f195f7b950032acaaa30ed1e1142",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/LICENSE.md",
+      "git_blob_sha1": "ad5a3286d5f54d72079c96586d5ed0258dafbf96",
+      "role": "DOCUMENT"
+    },
+    {
+      "path": "rafcodephi/PROVENANCE.json",
+      "git_blob_sha1": "c52c8754585a0c336f14f69567ac866f4460ee49",
+      "role": "STRUCTURED_SOURCE"
+    },
+    {
+      "path": "rafcodephi/README.md",
+      "git_blob_sha1": "8b5570dc6850ca6c0e58c691e25e4861f6d99938",
+      "role": "DOCUMENT"
+    }
+  ],
+  "routes": [
+    {
+      "id": "R01",
+      "title": "Federal metadata and curated public releases",
+      "sql": [
+        "rafcodephi/governance/sql/rafaelia_federated_data_schema.v1.DRAFT.sql"
+      ],
+      "depends_on": [],
+      "external_prerequisites": [
+        "Expected roles; approved isolated database and lawful data scope"
+      ],
+      "docs": [
+        "rafcodephi/governance/DATA_FEDERATION_V1.md",
+        "rafcodephi/governance/SECURITY_ACCEPTANCE_V1.md",
+        "rafcodephi/governance/data_federation_contract.v1.json"
+      ],
+      "expectation": "Private metadata, lineage and curated release; no direct private read-through.",
+      "acceptance": "Validate anonymous/authenticated denial, publication approval, revocation and cross-tenant isolation.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R02",
+      "title": "Nested provenance and custody",
+      "sql": [
+        "rafcodephi/governance/sql/rafaelia_nested_provenance_custody.v1.DRAFT.sql"
+      ],
+      "depends_on": [],
+      "external_prerequisites": [
+        "Expected roles; isolated custody fixtures"
+      ],
+      "docs": [
+        "rafcodephi/governance/NESTED_PROVENANCE_CUSTODY_V1.md",
+        "rafcodephi/governance/nested_provenance_custody.v1.json"
+      ],
+      "expectation": "Project graph and custody events with cycle and mutation checks.",
+      "acceptance": "Reject cycles, inconsistent edge/event and unauthorized access; provenance does not prove authorship.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R03",
+      "title": "Schema request bridge",
+      "sql": [
+        "rafcodephi/governance/sql/schema_request_control_v1.DRAFT.sql",
+        "rafcodephi/governance/sql/schema_request_control_v1.test.sql"
+      ],
+      "depends_on": [],
+      "external_prerequisites": [
+        "Expected roles; disposable PostgreSQL"
+      ],
+      "docs": [
+        "rafcodephi/governance/TRIGGER_SCHEMA_BRIDGE_V1.md"
+      ],
+      "expectation": "Typed schema request and event, no arbitrary DDL executor.",
+      "acceptance": "Run existing test after isolated source installation; reject invalid requests and mutations.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R04",
+      "title": "LOG999 projection",
+      "sql": [
+        "rafcodephi/governance/sql/log999_three_layer_projection.v1.DRAFT.sql"
+      ],
+      "depends_on": [],
+      "external_prerequisites": [
+        "Independent mathematical source and numerical reference"
+      ],
+      "docs": [
+        "rafcodephi/governance/LOG999_THREE_LAYER_CROSSWALK_V1.md"
+      ],
+      "expectation": "Read-only numerical projection.",
+      "acceptance": "Compare tolerances, domain and boundary cases; no physical/scientific claim.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R05",
+      "title": "Map driver L9",
+      "sql": [
+        "rafcodephi/governance/sql/mapa_driver_l9_v1.DRAFT.sql"
+      ],
+      "depends_on": [],
+      "external_prerequisites": [
+        "raf_private.mapa_cross_source_registry_v1",
+        "raf_private.mapa_cross_source_edges_v1"
+      ],
+      "docs": [
+        "rafcodephi/governance/README.md"
+      ],
+      "expectation": "Driver catalog and projection, not a network connector.",
+      "acceptance": "Verify external schemas, keys, negative driver/permission cases and rollback.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R06",
+      "title": "Drive selection intent",
+      "sql": [
+        "rafcodephi/governance/sql/drive_cloud_selection_intents_v1.DRAFT.sql"
+      ],
+      "depends_on": [
+        "R05"
+      ],
+      "external_prerequisites": [
+        "Approved connector/OAuth for actual external reads"
+      ],
+      "docs": [
+        "rafcodephi/governance/README.md"
+      ],
+      "expectation": "Register selection intent without copying source bytes.",
+      "acceptance": "Reject unapproved drivers and mutations; no inference of external access.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R07",
+      "title": "Drive metadata inventory",
+      "sql": [
+        "rafcodephi/governance/sql/drive_metadata_index_v1.DRAFT.sql"
+      ],
+      "depends_on": [
+        "R05"
+      ],
+      "external_prerequisites": [
+        "Authorized provider metadata fixture"
+      ],
+      "docs": [
+        "rafcodephi/governance/README.md"
+      ],
+      "expectation": "Metadata and scan receipts, not raw content identity.",
+      "acceptance": "Test duplicate/invalid provenance, keys, grants and mutations.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R08",
+      "title": "Drive search and path",
+      "sql": [
+        "rafcodephi/governance/sql/drive_query_path_v1.DRAFT.sql"
+      ],
+      "depends_on": [
+        "R07"
+      ],
+      "external_prerequisites": [],
+      "docs": [
+        "rafcodephi/governance/README.md"
+      ],
+      "expectation": "Bounded search and parent path.",
+      "acceptance": "Test cycles, missing parent, ambiguous names, limits and permissions.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R09",
+      "title": "Drive–GitHub correspondence",
+      "sql": [
+        "rafcodephi/governance/sql/drive_github_correspondence_v1.DRAFT.sql"
+      ],
+      "depends_on": [
+        "R07"
+      ],
+      "external_prerequisites": [
+        "Authorized UTF-8 text and Git object identity comparison"
+      ],
+      "docs": [
+        "rafcodephi/governance/README.md"
+      ],
+      "expectation": "Scoped text correspondence evidence only.",
+      "acceptance": "Test invalid/missing refs and mismatch; separately verify raw-byte identity if needed.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R10",
+      "title": "GitHub tree catalog",
+      "sql": [
+        "rafcodephi/governance/sql/github_tree_catalog_v1.DRAFT.sql",
+        "rafcodephi/governance/sql/github_tree_catalog_v1.test.sql"
+      ],
+      "depends_on": [],
+      "external_prerequisites": [
+        "Existing raf_private schema; expected roles; synthetic tree"
+      ],
+      "docs": [
+        "rafcodephi/governance/GITHUB_TREE_CATALOG_V1.md"
+      ],
+      "expectation": "Tree entries and checkpoint metadata without content bytes.",
+      "acceptance": "Run isolated fixture; reject incomplete, duplicate and invalid identities.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R11",
+      "title": "Reconstruction links",
+      "sql": [
+        "rafcodephi/governance/sql/reconstruction_links_v1.sql",
+        "rafcodephi/governance/sql/reconstruction_links_v1.test.sql"
+      ],
+      "depends_on": [
+        "R07"
+      ],
+      "external_prerequisites": [
+        "Existing schema; expected roles; isolated fixture with at least one valid link"
+      ],
+      "docs": [
+        "rafcodephi/governance/RECONSTRUCTION_LINKS_V1.md"
+      ],
+      "expectation": "Searchable source-to-execution links and batch ledger.",
+      "acceptance": "Existing test requires populated link; construct isolated fixture, test negative search/mutation; never use production.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R12",
+      "title": "Omega forest route matrix",
+      "sql": [
+        "rafcodephi/governance/sql/omega_forest_route_matrix_v1.DRAFT.sql",
+        "rafcodephi/governance/sql/omega_forest_route_matrix_v1.VERIFY.sql"
+      ],
+      "depends_on": [
+        "R05"
+      ],
+      "external_prerequisites": [
+        "raf_private.mapa_cross_source_edges_v1",
+        "raf_private.omega_semantic_edges_v1"
+      ],
+      "docs": [
+        "rafcodephi/governance/README.md"
+      ],
+      "expectation": "Security-invoker projection of typed routes; source snapshot, not migration.",
+      "acceptance": "Compare source sets and route keys with authorized read-only verification; never replay blindly.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    },
+    {
+      "id": "R13",
+      "title": "RAFDB and TRUNCATE guard",
+      "sql": [
+        "rafcodephi/governance/sql/rafdb_federated_events_v1.DRAFT.sql",
+        "rafcodephi/governance/sql/rafdb_federated_events_v1.test.sql",
+        "rafcodephi/governance/sql/rafdb_truncate_guard_v1.REVIEW.sql",
+        "rafcodephi/governance/sql/rafdb_truncate_guard_v1.test.sql"
+      ],
+      "depends_on": [],
+      "external_prerequisites": [
+        "Expected roles; isolated legacy schema/rejector; no production data"
+      ],
+      "docs": [
+        "rafcodephi/governance/RAFDB_SUPABASE_FEDERATION_V1.md",
+        "rafcodephi/governance/evidence/README.md",
+        "rafcodephi/governance/evidence/sql_contract.v1.json"
+      ],
+      "expectation": "Source-bound event ledger; reuse existing rejection function for TRUNCATE.",
+      "acceptance": "Legacy rejector uses SQLSTATE 23514; synthetic fixture rejects UPDATE/DELETE/TRUNCATE, preserves row. Review SQL rolls back; not migration.",
+      "execution": "NOT_RUN_IN_THIS_CYCLE",
+      "deployment": "VERIFY_PROVIDER_SEPARATELY",
+      "claim_allowed": false
+    }
+  ],
+  "dependency_order": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13"
+  ],
+  "mutable_pointers": [
+    "rafcodephi/README.md",
+    "rafcodephi/AGENTS.md"
+  ],
+  "entrypoints": [
+    "rafcodephi/START_HERE.md",
+    "rafcodephi/governance/evidence/RECONSTRUCTION_V1.md",
+    "rafcodephi/governance/evidence/reconstruction_routes.v1.json",
+    "rafcodephi/governance/evidence/verify_reconstruction_routes.py",
+    "rafcodephi/governance/evidence/verify_sql_contract.py",
+    "rafcodephi/governance/evidence/reconcile_migrations.py",
+    "rafcodephi/governance/evidence/test_reconcile_migrations.py"
+  ],
+  "planned": [
+    {
+      "id": "P01",
+      "purpose": "Restricted BitContract rights and integration",
+      "state": "BLOCKED_RIGHTS_REVIEW",
+      "acceptance": "Approve rights/license and trust anchor; measure integration; no restricted source here"
+    },
+    {
+      "id": "P02",
+      "purpose": "Studio evidence interface",
+      "state": "PROPOSED",
+      "acceptance": "Sanitized synthetic payload, authorization, UI tests and upstream conventions"
+    },
+    {
+      "id": "P03",
+      "purpose": "Migration reconciliation",
+      "state": "PARTIAL_HOST_TOOL_EXISTS",
+      "acceptance": "Private inventory, exact DDL and dependency comparison beyond name matches; no replay"
+    },
+    {
+      "id": "P04",
+      "purpose": "Upstream contribution",
+      "state": "PROPOSED",
+      "acceptance": "Fresh upstream base, generic isolated Apache-compatible fix, tests and review; no private overlay"
+    }
+  ]
+}

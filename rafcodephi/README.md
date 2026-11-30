@@ -24,3 +24,7 @@ Baseline and scope: [PROVENANCE.json](PROVENANCE.json). Licenses: [LICENSE.md](L
 ## Federated evidence contract
 
 Read [FEDERATION_CONTRACT_V1.md](FEDERATION_CONTRACT_V1.md) and [FEDERATED_RECEIPT_V1.schema.json](FEDERATED_RECEIPT_V1.schema.json) for a public-safe schema and authority gates. These are draft specifications, **not** a deployed provider integration.
+
+## Reconstruction entrypoint
+
+Use [START HERE Ω](START_HERE.md) for bounded human/AI navigation through contracts, SQL, tests, evidence and recovery.
