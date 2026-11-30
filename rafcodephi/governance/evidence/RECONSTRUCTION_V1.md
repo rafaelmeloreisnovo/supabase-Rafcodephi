@@ -30,3 +30,11 @@ Record route, predecessor, source/blob, requirement, command/environment, exit s
 
 ## 5. Expectations and rights
 P01–P04 are proposals or partial/blocked; no research code with restrictive license is included. Preserve Apache-2.0 legacy and notices; new noncommercial license and commercial audit/penalty terms require rights and legal approval. [Evidence controls](README.md) and [security acceptance](../SECURITY_ACCEPTANCE_V1.md) map methods to standards, not certification. No performance claim without comparable measurements. Catalog/receipt establish source identity only; SQL runtime and private migration equivalence not tested in this cycle.
+
+## 6. Reproduce the new route verifier tests
+
+```sh
+(cd rafcodephi/governance/evidence && python3 -m unittest -v test_verify_reconstruction_routes)
+```
+
+The [test source](test_verify_reconstruction_routes.py), [synthetic test log](route_test.synthetic.log.txt) and [successor receipt](receipt.route_test.v1.json) record 12/12 local tests at the exact verifier/test blobs (one positive, eleven negative). This is PASS_SCOPED for synthetic Git fixtures, not a full repository checkout, SQL runtime or CI approval. The full checkout was blocked by DNS in that execution environment. The earlier [catalog receipt](receipt.reconstruction_routes.v1.json) remains historical. Re-run on the current trusted checkout before promotion; record a new receipt rather than overwriting either one.
