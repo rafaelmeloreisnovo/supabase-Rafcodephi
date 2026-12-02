@@ -1,0 +1,17 @@
+{
+  "schema": "rafcodephi.change_receipt.v1",
+  "predecessor": "25acf5d1ae7b541c9f3a035ed7ce928738383e63",
+  "scope": "offline migration name crosswalk",
+  "tests": {
+    "status": "PASS_SCOPED",
+    "count": 7,
+    "environment": "local Python standard library, synthetic fixtures",
+    "source_blob_sha1": "c3a8c87f6599932dad42be6fc219bb43af143b3e",
+    "test_blob_sha1": "d8aad1412cf5f839672c850e29ff18b09325b799"
+  },
+  "sql_execution": "NOT_RUN",
+  "provider_write": "NOT_RUN",
+  "private_inventory": "NOT_COMMITTED",
+  "claim_allowed": false,
+  "rollback": "revert this additive commit"
+}

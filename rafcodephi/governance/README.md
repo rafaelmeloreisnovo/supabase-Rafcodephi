@@ -50,3 +50,7 @@ Use ISO/IEC 27001:2022 for information security management, ISO/IEC 27701:2025 f
 Rollback while draft: close without merge. Once live: stop publishing, revoke affected release, invalidate caches/URLs, restore from tested backup when necessary and append an incident/correction event. Never delete source history silently.
 
 R3: F_ok=source schema and controls drafted; F_gap=live service, lawful source scope, tests and independent authorization; F_next=single non-sensitive seed dataset and exact provider verification.
+
+## SQL evidence contract (review candidate)
+
+See [SQL evidence V1](evidence/README.md) for pinned SQL identities, requirement links, test gates and scoped badges. This is not a production migration or a certification claim.

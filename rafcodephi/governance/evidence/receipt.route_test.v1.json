@@ -1,0 +1,30 @@
+{
+  "schema": "rafcodephi.change_receipt.v1",
+  "predecessor": "6883d5fec0c8051e88a751e36c485f239325db7a",
+  "scope": "exact verifier blob on synthetic local Git repositories",
+  "verification": {
+    "status": "PASS_SCOPED",
+    "count": 12,
+    "positive": 1,
+    "negative": 11,
+    "environment": "Python 3.13.5 / git 2.47.3, Linux host",
+    "command": "python3 test_verify_reconstruction_routes.py",
+    "verifier_blob_sha1": "4d45d36e88051faba562df862cbf4f81b5c42384",
+    "test_blob_sha1": "352a287f167ed7c6d1636aead9613d5cfff00298",
+    "log_sha256": "89debdfbefd9f17aaaf88c84c76e9e3f2de3dbe71abe9f1ee26b131095cdf7f5",
+    "log_ref": "rafcodephi/governance/evidence/route_test.synthetic.log.txt"
+  },
+  "source_readback": {
+    "catalog_predecessor_files": 45,
+    "unchanged": 43,
+    "additive_pointers": 2,
+    "sql_blobs_unchanged": 20,
+    "root_license_unchanged": true
+  },
+  "exact_checkout": "BLOCKED_DNS",
+  "sql_execution": "NOT_RUN",
+  "provider_write": "NOT_RUN",
+  "claim_allowed": false,
+  "next": "run verifier on authorized complete checkout, recheck exact-head CI, isolate SQL runtime tests",
+  "rollback": "revert additive test and receipt commit after review; no provider changes"
+}
