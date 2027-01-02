@@ -137,7 +137,7 @@
     "unknown_path_origins": "TOKEN_VAZIO is retained for path origins not mapped to an exact PR/commit; namespace alone is not proof.",
     "upstream_authorship_claim": "NOT_CLAIMED",
     "global_priority_claim": "NOT_CLAIMED",
-    "source_pr_field_meaning": "source_pr identifies the PR that introduced the path; later_change_prs records known follow-up changes. Unknown origins remain TOKEN_VAZIO."
+    "source_pr_field_meaning": "source_pr identifies the PR that introduced the path; later_change_prs and later_change_pr_head_prefixes record known follow-up changes. Unknown origins remain TOKEN_VAZIO."
   },
   "audit_change_paths": [
     "rafcodephi/governance/evidence/PROVENANCE_MANIFEST_V1.json",
@@ -155,7 +155,13 @@
       "source_pr": 1,
       "source_pr_url": "https://github.com/rafaelmeloreisnovo/supabase-Rafcodephi/pull/1",
       "source_pr_head_prefix": "fd2e3cd8ad3b",
-      "database_correlation": "ROOT_FILE_MODIFIED_ADDITIVELY"
+      "database_correlation": "ROOT_FILE_MODIFIED_ADDITIVELY",
+      "later_change_prs": [
+        16
+      ],
+      "later_change_pr_head_prefixes": [
+        "6a71f30402c1"
+      ]
     },
     {
       "path": "README.md",
@@ -165,7 +171,13 @@
       "source_pr": 1,
       "source_pr_url": "https://github.com/rafaelmeloreisnovo/supabase-Rafcodephi/pull/1",
       "source_pr_head_prefix": "fd2e3cd8ad3b",
-      "database_correlation": "ROOT_FILE_MODIFIED_ADDITIVELY"
+      "database_correlation": "ROOT_FILE_MODIFIED_ADDITIVELY",
+      "later_change_prs": [
+        16
+      ],
+      "later_change_pr_head_prefixes": [
+        "6a71f30402c1"
+      ]
     },
     {
       "path": "rafcodephi/AGENTS.md",
@@ -234,6 +246,9 @@
       "size_bytes": 2731,
       "later_change_prs": [
         2
+      ],
+      "later_change_pr_head_prefixes": [
+        "cdc78bf27906"
       ]
     },
     {
@@ -300,7 +315,13 @@
       "source_pr_url": "https://github.com/rafaelmeloreisnovo/supabase-Rafcodephi/pull/3",
       "source_pr_head_prefix": "1c57b63ba5d6",
       "database_correlation": "NOT_CHECKED",
-      "size_bytes": 6050
+      "size_bytes": 6050,
+      "later_change_prs": [
+        9
+      ],
+      "later_change_pr_head_prefixes": [
+        "755cc2fc2625"
+      ]
     },
     {
       "path": "rafcodephi/governance/RECONSTRUCTION_LINKS_V1.md",
