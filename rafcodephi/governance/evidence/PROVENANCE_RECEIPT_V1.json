@@ -1,0 +1,20 @@
+{
+  "schema_version": "rafcodephi.provenance_receipt.v1",
+  "receipt_id": "RCP-RAFCODEPHI-PROVENANCE-20270102-001",
+  "created_at_utc": "2027-01-02T12:08:45.533Z",
+  "repository": "rafaelmeloreisnovo/supabase-Rafcodephi",
+  "branch": "audit/provenance-nonregression-20270102",
+  "predecessor_commit": "76098308eb85bf3f6f1b35ddaf4fa4262de99125",
+  "predecessor_notion_page": "https://app.notion.com/p/440ef41405228115a750d34a3eaeeefc",
+  "manifest_path": "rafcodephi/governance/evidence/PROVENANCE_MANIFEST_V1.json",
+  "manifest_sha256": "cd106dc93e7e148d9f608ef365af824ffe61dc453a079186712ba2b6110388e0",
+  "hash_algorithm": "SHA-256 over exact UTF-8 manifest bytes including final LF",
+  "file_inventory_count": 38,
+  "test_path": "rafcodephi/governance/evidence/tests/test_provenance_manifest.py",
+  "test_status": "PENDING_CI",
+  "ci_status": "PENDING_DRAFT_PR",
+  "branch_protection_status": "BLOCKED_NOT_CONFIGURED",
+  "license_review_path": "rafcodephi/governance/evidence/LICENSE_REVIEW_V1.md",
+  "merge_status": "BLOCKED_PENDING_BRANCH_PROTECTION_AND_EXPLICIT_APPROVAL",
+  "claim_allowed": false
+}

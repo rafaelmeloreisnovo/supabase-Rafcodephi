@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: Apache-2.0
+name: RAFCODEPHI provenance manifest
+
+on:
+  pull_request:
+    paths:
+      - 'rafcodephi/governance/evidence/**'
+      - '.github/workflows/rafcodephi-provenance-manifest.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  provenance-non-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout inventoried paths and bounded commit history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 20
+          filter: blob:none
+          sparse-checkout: |
+            /AGENTS.md
+            /README.md
+            /rafcodephi/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Verify frozen source hashes, predecessor and scope
+        env:
+          AUDIT_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 -m unittest -v rafcodephi.governance.evidence.tests.test_provenance_manifest
