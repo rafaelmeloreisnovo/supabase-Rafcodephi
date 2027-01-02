@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: Apache-2.0
+name: RAFCODEPHI provenance manifest
+
+on:
+  pull_request:
+    paths:
+      - 'rafcodephi/governance/evidence/**'
+      - '.github/workflows/rafcodephi-provenance-manifest.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  provenance-non-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact PR merge candidate and history
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify frozen source hashes, predecessor and scope
+        env:
+          AUDIT_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 -m unittest -v rafcodephi.governance.evidence.tests.test_provenance_manifest
