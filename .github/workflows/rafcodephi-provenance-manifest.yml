@@ -15,10 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Checkout exact PR merge candidate and history
+      - name: Checkout inventoried paths and bounded commit history
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          fetch-depth: 0
+          fetch-depth: 20
+          filter: blob:none
+          sparse-checkout: |
+            /AGENTS.md
+            /README.md
+            /rafcodephi/
+          sparse-checkout-cone-mode: false
           persist-credentials: false
       - name: Verify frozen source hashes, predecessor and scope
         env:
