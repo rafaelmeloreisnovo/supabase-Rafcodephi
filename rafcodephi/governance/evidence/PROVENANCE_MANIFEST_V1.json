@@ -136,7 +136,8 @@
     "identity_claim": "GitHub attributes selected source commits to account rafaelmeloreisnovo / author Rafael mreis; identity and independent authorship are not legally adjudicated.",
     "unknown_path_origins": "TOKEN_VAZIO is retained for path origins not mapped to an exact PR/commit; namespace alone is not proof.",
     "upstream_authorship_claim": "NOT_CLAIMED",
-    "global_priority_claim": "NOT_CLAIMED"
+    "global_priority_claim": "NOT_CLAIMED",
+    "source_pr_field_meaning": "source_pr identifies the PR that introduced the path; later_change_prs records known follow-up changes. Unknown origins remain TOKEN_VAZIO."
   },
   "audit_change_paths": [
     "rafcodephi/governance/evidence/PROVENANCE_MANIFEST_V1.json",
@@ -226,11 +227,14 @@
       "git_blob_sha1": "8b5570dc6850ca6c0e58c691e25e4861f6d99938",
       "upstream_tree_state": "ABSENT_AT_COMPARED_UPSTREAM_HEAD",
       "artifact_kind": "overlay_readme",
-      "source_pr": 2,
-      "source_pr_url": "https://github.com/rafaelmeloreisnovo/supabase-Rafcodephi/pull/2",
-      "source_pr_head_prefix": "cdc78bf27906",
+      "source_pr": 1,
+      "source_pr_url": "https://github.com/rafaelmeloreisnovo/supabase-Rafcodephi/pull/1",
+      "source_pr_head_prefix": "fd2e3cd8ad3b",
       "database_correlation": "NOT_CHECKED",
-      "size_bytes": 2731
+      "size_bytes": 2731,
+      "later_change_prs": [
+        2
+      ]
     },
     {
       "path": "rafcodephi/governance/DATA_FEDERATION_V1.md",
@@ -295,7 +299,8 @@
       "source_pr": 3,
       "source_pr_url": "https://github.com/rafaelmeloreisnovo/supabase-Rafcodephi/pull/3",
       "source_pr_head_prefix": "1c57b63ba5d6",
-      "database_correlation": "NOT_CHECKED"
+      "database_correlation": "NOT_CHECKED",
+      "size_bytes": 6050
     },
     {
       "path": "rafcodephi/governance/RECONSTRUCTION_LINKS_V1.md",
@@ -471,7 +476,7 @@
       "source_pr_url": "https://github.com/rafaelmeloreisnovo/supabase-Rafcodephi/pull/11",
       "source_pr_head_prefix": "abdeb64d84d7",
       "database_correlation": "NOT_RUN_IN_THIS_AUDIT",
-      "size_bytes": 4085
+      "size_bytes": 4086
     },
     {
       "path": "rafcodephi/governance/sql/rafaelia_federated_data_schema.v1.DRAFT.sql",
@@ -493,7 +498,7 @@
       "source_pr_url": "https://github.com/rafaelmeloreisnovo/supabase-Rafcodephi/pull/5",
       "source_pr_head_prefix": "b8e494967039",
       "database_correlation": "NOT_FOUND_IN_CURRENT_CATALOG",
-      "size_bytes": 9644
+      "size_bytes": 9647
     },
     {
       "path": "rafcodephi/governance/sql/rafdb_federated_events_v1.DRAFT.sql",
